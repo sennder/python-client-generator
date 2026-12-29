@@ -50,7 +50,7 @@ def sanitize_name(name: str) -> str:
 
 
 def to_python_name(name: str) -> str:
-    name = name.replace("-", "_")  # Un-dash
+    name = name.replace("-", "_").replace(".", "_")
     name = re.sub(r"^\d*", "", name)  # Remove digits fom beginning
     return name
 
